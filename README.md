@@ -1,0 +1,1 @@
+# Ngga-tau-intinya-buat-bot-dc-
